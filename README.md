@@ -33,3 +33,9 @@ Render supplies `PORT`; the server listens on `0.0.0.0`.
 Supported hosts: Amazon, Star Tech, ShopZ, Releva and Illin.
 
 Retailers may block automated requests or omit product metadata. In those cases the site shows an unavailable state instead of inventing a price or image. Confirm current product details with the retailer. Affiliate links are disclosed on the website. Node.js 20 or newer is required.
+
+## Blogger content integration
+
+The store includes `/blog.html`, which reads public posts from the free Blogger JSONP feed configured in that page. The connected publication is `https://mrxshahin.blogspot.com/`. Publish articles in Blogger; new public posts appear on the store's Blog & Guides page automatically. Product search, catalogue data and retailer lookup APIs remain on the Render Node.js service.
+
+To connect a different Blogspot publication, change the `BLOG_URL` constant in `blog.html` to its base URL. No Blogger API key or paid domain is required. The Blogger blog itself must be public and allow its public feed to be read.
